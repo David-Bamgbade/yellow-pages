@@ -1,0 +1,7 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 3, "column": 0}, "map": {"version":3,"sources":[],"names":[],"mappings":"","debugId":null}},
+    {"offset": {"line": 14, "column": 0}, "map": {"version":3,"sources":["file:///C:/Users/dell/OneDrive/Desktop/ad_test/yellowpages-frontend/src/app/page.tsx"],"sourcesContent":["// export default function Home() {\n//   return (\n//     <div className=\"min-h-screen bg-gradient-to-br from-blue-500 to-purple-600 flex items-center justify-center\">\n//       <div className=\"text-center text-white\">\n//         <h1 className=\"text-6xl font-bold mb-4\">YellowPages Pro</h1>\n//         <p className=\"text-xl mb-8\">Business Directory - Ready for Development!</p>\n//         <div className=\"bg-white/20 p-6 rounded-lg backdrop-blur-sm\">\n//           <p className=\"text-lg\">✅ Frontend is running successfully</p>\n//           <p className=\"text-lg\">🚀 Next.js 15 with Turbopack</p>\n//           <p className=\"text-lg\">🎨 Tailwind CSS ready</p>\n//           <p className=\"text-lg\">📱 Responsive design</p>\n//         </div>\n//       </div>\n//     </div>\n//   )\n// }\n\n"],"names":[],"mappings":"AAAA,mCAAmC;AACnC,aAAa;AACb,oHAAoH;AACpH,iDAAiD;AACjD,uEAAuE;AACvE,sFAAsF;AACtF,wEAAwE;AACxE,0EAA0E;AAC1E,oEAAoE;AACpE,6DAA6D;AAC7D,4DAA4D;AAC5D,iBAAiB;AACjB,eAAe;AACf,aAAa;AACb,MAAM;AACN,IAAI","debugId":null}}]
+}
